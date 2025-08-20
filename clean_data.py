@@ -4,8 +4,8 @@ import argparse
 import os
 
 def clean_column():
-     # Get all CSV files in current directory
-        csv_files = [f for f in os.listdir('.') if f.endswith('.csv')]
+     # Get all CSV files in current directory except topic.csv
+        csv_files = [f for f in os.listdir('.') if f.endswith('.csv') and f != 'topic.csv']
         
         for file in csv_files:
             try:
@@ -32,15 +32,15 @@ def clean_column():
 
 def clean_dup():
     try:
-        # Load LLM.csv titles
+        # Load LLM_corr.csv titles
         if not os.path.exists('LLM_corr.csv'):
             print("LLM_corr.csv not found.")
             exit(1)
         llm_df = pd.read_csv('LLM_corr.csv')
         llm_titles = set(llm_df['Title'].str.lower())
         
-        # Get all CSV files except LLM.csv
-        csv_files = [f for f in os.listdir('.') if f.endswith('.csv') and f != 'LLM_corr.csv']
+        # Get all CSV files except LLM_corr.csv and topic.csv
+        csv_files = [f for f in os.listdir('.') if f.endswith('.csv') and f != 'LLM_corr.csv' and f != 'topic.csv']
         
         for file in csv_files:
             df = pd.read_csv(file)
