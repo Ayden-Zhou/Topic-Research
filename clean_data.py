@@ -110,6 +110,18 @@ def get_corr_cites():
     except Exception as e:
         print(f"Error: {e}")
 
+def clean_llm_duplicates():
+    try:
+        df = pd.read_csv('LLM_corr.csv')
+        if 'Title' not in df.columns:
+            print("No 'Title' column in LLM_corr.csv.")
+            return
+        df = df.drop_duplicates(subset=['Title'])
+        df.to_csv('LLM_corr.csv', index=False)
+        print("Removed duplicates from LLM_corr.csv based on Title.")
+    except Exception as e:
+        print(f"Error: {e}")
+
 
 # Example usage
 # clean_csv()
@@ -120,6 +132,7 @@ if __name__ == "__main__":
     parser.add_argument('--clean_dup', action='store_true', help="Remove duplicate rows based on LLM.csv titles")
     parser.add_argument('--clean_low_cites', action='store_true', help="Remove rows with CitesPerYear < 20 in CSV files except Topic.csv")
     parser.add_argument('--get_corr_cites', action='store_true', help="Adjust CitesPerYear and save as _corr.csv")
+    parser.add_argument('--clean', action='store_true', help="Remove duplicate rows in LLM_corr.csv based on Title")
     
     args = parser.parse_args()
     
@@ -131,6 +144,8 @@ if __name__ == "__main__":
         clean_low_cites()
     elif args.get_corr_cites:
         get_corr_cites()
+    elif args.clean:
+        clean_llm_duplicates()
     else:
         print("No argument provided")
 
