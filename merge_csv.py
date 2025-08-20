@@ -1,27 +1,32 @@
 
+import argparse
 import pandas as pd
+import os
 
-def merge_csvs():
-    files = [
-        ('LLM_2023.csv', 2023),
-        ('LLM_2024.csv', 2024),
-        ('LLM_2025.csv', 2025)
-    ]
-    
-    dfs = []
-    for file, year in files:
-        df = pd.read_csv(file)
-        if 'ChatGPT' in df.columns:
-            df = df.rename(columns={'ChatGPT': 'Topic'})
-        df['Year'] = year
-        # Select and order columns
-        columns = ['CitesPerYear', 'Year', 'Title', 'Abstract', 'Topic']
-        df = df[[col for col in columns if col in df.columns]]
-        dfs.append(df)
-    
-    merged_df = pd.concat(dfs, ignore_index=True)
-    merged_df.to_csv('LLM.csv', index=False)
-    print("Merged CSV created successfully.")
+def main():
+    parser = argparse.ArgumentParser(description='Merge a CSV file into LLM_corr.csv and delete the original.')
+    parser.add_argument('input_file', type=str, help='The CSV file to merge')
+    args = parser.parse_args()
 
-# Run the function
-merge_csvs()
+    # Load LLM_corr.csv
+    try:
+        llm_df = pd.read_csv('LLM_corr.csv')
+    except FileNotFoundError:
+        llm_df = pd.DataFrame()
+
+    # Load input CSV
+    input_df = pd.read_csv(args.input_file)
+
+    # Merge (concat)
+    merged_df = pd.concat([llm_df, input_df], ignore_index=True)
+
+    # Save back
+    merged_df.to_csv('LLM_corr.csv', index=False)
+
+    # Delete input file
+    os.remove(args.input_file)
+
+    print(f"已将 {args.input_file} 合并到 LLM_corr.csv 并删除原文件。")
+
+if __name__ == '__main__':
+    main()
