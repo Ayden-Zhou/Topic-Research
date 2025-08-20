@@ -1,20 +1,20 @@
-Topic
-others
-代码大模型 (Code-Oriented LLMs)
-可解释性与行为理解 (Interpretability & Behavior Understanding)
-垂直领域应用 (Domain-Specific LLMs)
-多模态 LLM (Multimodal Large Language Models)
-对齐与安全 (Alignment & Safety)
-微调 (Fine-Tuning)
-总结与报告 (Tutorials/Tech Report/Review)
-持续学习与知识编辑 (Continual Learning & Knowledge Editing)
-思维链 (Reasoning & Chain-of-Thought)
-提示编程与上下文学习 (Prompt Engineering & In-推理与Context Learning)
-数据工程与合成数据 (Data Curation & Synthetic Data)
-智能体与工具使用 (LLM Agents & Tool Use)
-架构创新 (Architectural Innovations)
-"检索增强与知识集成 (Retrieval-Augmented Generation, RAG & Knowledge Integration)"
-模型压缩与加速 (Model Compression & Acceleration)
-模型评估与基准 (Evaluation & Benchmarking)
-长上下文与内存机制 (Long Context & Memory Systems)
-预训练与规模 (Pretraining & Scaling Laws)
+Topic,2023_Cites,2024_Cites,2025_Cites,2023_Count,2024_Count,2025_Count
+others,0.0,0.0,93.75,0.0,0.0,1.0
+代码大模型 (Code-Oriented LLMs),411.2149532648598,2992.98245623,440.625,9.0,26.0,5.0
+可解释性与行为理解 (Interpretability & Behavior Understanding),706.5420560716823,1429.8245614275438,431.25,13.0,30.0,5.0
+垂直领域应用 (Domain-Specific LLMs),6979.439252175047,9842.105263197544,5021.875,71.0,174.0,60.0
+多模态 LLM (Multimodal Large Language Models),4257.943925635141,6898.245613829825,2937.5,30.0,68.0,19.0
+对齐与安全 (Alignment & Safety),5258.411215008037,8005.263158279649,3478.125,42.0,112.0,13.0
+微调 (Fine-Tuning),5724.299065308972,5218.421052651403,1403.125,11.0,51.0,9.0
+总结与报告 (Survey/Review/Tutorial/Report),5554.205607445047,19986.842104835087,5865.625,33.0,123.0,56.0
+持续学习与知识编辑 (Continual Learning & Knowledge Editing),140.65420562317757,1474.56140349,284.375,5.0,27.0,5.0
+推理与思维链 (Reasoning & Chain-of-Thought),1092.5233645371027,1335.9649122245614,2578.125,9.0,24.0,27.0
+提示词工程与上下文学习 (Prompt Engineering & In-Context Learning),1392.523364498785,1775.4385963610525,212.5,18.0,28.0,4.0
+数据工程与合成数据 (Data Curation & Synthetic Data),1091.12149528757,1643.8596492707018,1171.875,11.0,37.0,7.0
+智能体与工具使用 (LLM Agents & Tool Use),2064.953271025047,5873.684210644913,1531.25,29.0,77.0,20.0
+架构创新 (Architectural Innovations),560.7476635830841,6176.315789185965,759.375,8.0,36.0,9.0
+"检索增强与知识集成 (Retrieval-Augmented Generation, RAG & Knowledge Integration)",707.9439252319626,2796.4912280285967,1493.75,11.0,50.0,24.0
+模型压缩与加速 (Model Compression & Acceleration),4068.691588856168,11232.456140680175,2387.5,37.0,149.0,30.0
+模型评估与基准 (Evaluation & Benchmarking),6761.682242967009,8714.912280560351,3596.875,47.0,120.0,29.0
+长上下文与内存机制 (Long Context & Memory Systems),691.1214952598131,1852.6315789856142,837.5,11.0,23.0,9.0
+预训练与规模 (Pretraining & Scaling Laws),548.5981308917757,3725.4385964589474,1259.375,6.0,45.0,11.0
