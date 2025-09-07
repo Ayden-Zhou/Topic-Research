@@ -54,8 +54,7 @@ for index, row in df.iterrows():
     ax2.set_ylabel('Count', color='black', fontsize=15)  # 调小字体
     ax2.tick_params(axis='y', labelcolor='black')  # 确保Y轴刻度黑色
     max_count = max(counts) * 1.25 if max(counts) > 0 else 1
-    ax2.set_ylim(0, math.ceil(max_count))  # 向上取整上限
-    ax2.yaxis.set_major_locator(MaxNLocator(integer=True))  # 强制刻度为整数
+    ax2.set_ylim(0, max_count)  # 设置范围为最大值的1.25倍
 
     # 调整层级以确保ax1在上
     ax1.set_zorder(ax2.get_zorder() + 1)
@@ -64,11 +63,12 @@ for index, row in df.iterrows():
     # 添加折线图点上方文本
     offset = max(cites) * 0.02 if max(cites) > 0 else 0.1  # 计算偏移
     for x, y in zip(years, cites):
-        ax1.text(x, y + offset, f'{y:.1f}', color='black', fontsize=12, ha='center', va='bottom')
+        ax1.text(x, y + offset, f'{y * 100:.2f}%', color='black', fontsize=12, ha='center', va='bottom')
 
-    # 添加柱状图底部文本（y=0.5 on ax2）
+    # 添加柱状图底部文本（y轴范围的1/8处）
+    text_y = max_count / 8
     for x, count in zip(years, counts):
-        ax2.text(x, 0.5, f'{count:.0f}', color='black', fontsize=12, ha='center', va='bottom')
+        ax2.text(x, text_y, f'{count * 100:.2f}%', color='black', fontsize=12, ha='center', va='bottom')
 
     # 图例
     lines1, labels1 = ax1.get_legend_handles_labels()
