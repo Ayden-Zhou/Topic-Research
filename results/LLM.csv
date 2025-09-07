@@ -1,0 +1,11 @@
+Rank,Author,Title,Citations,Year,Publisher,Venue,Source,cit/year
+5,"S Wu, H Fei, L Qu, W Ji, TS Chua",Next-gpt: Any-to-any multimodal llm,795,2024, openreview.net,first International …,https://openreview.net/forum?id=NZQkumsNlf,398
+4,"J Gu, X Jiang, Z Shi, H Tan, X Zhai, C Xu, W Li…",A survey on llm-as-a-judge,490,2024, arxiv.org, arXiv preprint arXiv …,https://arxiv.org/abs/2411.15594,245
+3,"M Gao, X Hu, X Yin, J Ruan, X Pu, X Wan",Llm-based nlg evaluation: Current status and challenges,159,2025, direct.mit.edu, Computational Linguistics,https://direct.mit.edu/coli/article/doi/10.1162/coli_a_00561/128807,159
+9,"M Mizrahi, G Kaplan, D Malkin, R Dror…",State of what art? a call for multi-prompt llm evaluation,198,2024, direct.mit.edu, Transactions of the …,https://direct.mit.edu/tacl/article/doi/10.1162/tacl_a_00681/123885,99
+2,"J Gallifant, M Afshar, S Ameen, Y Aphinyanaphongs…",The TRIPOD-LLM reporting guideline for studies using large language models,91,2025, nature.com, Nature medicine,https://www.nature.com/articles/s41591-024-03425-5,91
+1,"H Zhou, C Hu, Y Yuan, Y Cui, Y Jin…","Large language model (llm) for telecommunications: A comprehensive survey on principles, key techniques, and opportunities",180,2024, ieeexplore.ieee.org, … Surveys & Tutorials,https://ieeexplore.ieee.org/abstract/document/10685369/,90
+6,"S Shankar, JD Zamfirescu-Pereira…",Who validates the validators? aligning llm-assisted evaluation of llm outputs with human preferences,175,2024, dl.acm.org, Proceedings of the 37th …,https://dl.acm.org/doi/abs/10.1145/3654777.3676450,88
+10,"C White, S Dooley, M Roberts, A Pal, B Feuer…","Livebench: A challenging, contamination-free llm benchmark",150,2024, livebench.ai, arXiv preprint arXiv …,https://livebench.ai/livebench.pdf,75
+7,"S An, Z Ma, Z Lin, N Zheng, JG Lou…",Make your llm fully utilize the context,98,2024, proceedings.neurips.cc, Advances in Neural …,https://proceedings.neurips.cc/paper_files/paper/2024/hash/71c3451f6cd6a4f82bb822db25cea4fd-Abstract-Conference.html,49
+8,"F Wu, N Zhang, S Jha, P McDaniel, C Xiao",A new era in llm security: Exploring security concerns in real-world llm-based systems,94,2024, arxiv.org, arXiv preprint arXiv …,https://arxiv.org/abs/2402.18649,47
